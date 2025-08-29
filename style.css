@@ -1,0 +1,365 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif; /* Use Inter */
+
+  
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #222;
+  line-height: 1.6;
+  min-height: 100vh;
+
+  /* Background image */
+  background: url('pic.png') no-repeat center center fixed;
+  background-size: cover;   /* Make sure it covers the whole screen */
+}
+
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+}
+
+.logo {
+  font-weight: 700;
+  color: #e67e22;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.navbar a.active {
+  border-bottom: 2px solid #333;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3rem 8%;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 16px;
+  margin-bottom: 1.5rem;
+  color: #444;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.btn-outline {
+  background: #fff;
+  border: 2px solid #ccc;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hero-img img {
+  width: 320px;
+  border-radius: 50%;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* ----------------- MENU SECTION ----------------- */
+.menu {
+  text-align: center;
+  padding: 5rem 8%; 
+  border-radius: 25px;
+  margin: 3rem 5%;
+}
+
+.menu h2 {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 1rem;
+ 
+}
+
+.menu p {
+  margin-bottom: 3rem;
+  color: #000;
+  
+}
+
+.menu-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* Card Style */
+.card {
+  position: relative;
+  backdrop-filter: blur(10px);
+  padding: 2rem 1.5rem 1rem;
+  border-radius: 20px;
+  width: 230px;
+  box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* Circle Image */
+.img-box {
+  width: 120px;
+  height: 120px;
+  margin: -80px auto 10px;
+  border-radius: 50%;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Text inside card */
+.card h3 {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #f39c12;
+}
+
+.card h4 {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+/* Price + icon */
+.price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.plus {
+  background: #f39c12;
+  color: #fff;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background 0.3s;
+}
+
+.plus:hover {
+  background: #e67e22;
+}
+
+/* ----------------- FRIES SECTION ----------------- */
+.fries {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3rem 8%;
+  margin: 3rem 5%;
+}
+
+.fries-img img {
+  width: 400px;      /* wider */
+  height: 200px;     /* fixed height so it doesn’t get too tall */
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+
+
+.fries-text {
+  max-width: 500px;
+  margin-left: 20px;
+}
+
+.fries-text h2 {
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+/* ----------------- SERVICES ----------------- */
+.services {
+  text-align: center;
+  padding: 3rem 8%;
+  margin-top: 2rem;
+}
+
+.service-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.service-icons span {
+  padding: 12px 18px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  font-weight: 500;
+}
+
+
+
+/* ================= RESPONSIVE DESIGN ================= */
+@media (max-width: 1024px) {
+  /* Hero */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-img img {
+    width: 250px;
+  }
+
+  /* Fries Section */
+  .fries {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .fries-img img {
+    width: 280px;
+  }
+
+  .fries-text {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  /* Hero */
+  .hero-text h1 {
+    font-size: 28px;
+  }
+
+  .hero-text p {
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* Menu Cards */
+  .menu-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+    max-width: 280px;
+  }
+
+  /* Special Noodles 1 */
+  .card.special {
+    width: 95%;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+
+  .hero-text h1 {
+    font-size: 24px;
+  }
+
+  .hero-img img {
+    width: 200px;
+  }
+
+  .fries-img img {
+    width: 220px;
+  }
+
+  .card {
+    width: 100%;
+  }
+}
+
+
+
